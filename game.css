@@ -1,0 +1,138 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #121b2e;
+    font-family: 'Hind Siliguri', sans-serif;
+    color: #00FFFF;
+    text-align: center;
+}
+
+
+.player1 {
+
+    /* margin-top: 10%; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 10px;
+}
+
+
+.player1Detailes {
+    /* display: block; */
+    text-align: center;
+    padding: 50px 80px;
+    margin: 20px;
+    border-radius: 30px;
+    box-shadow: 0 0 20px #FF00FF;
+    border: 2px solid #00FFFF;
+}
+
+
+
+input {
+
+    font-size: 15px;
+    font-weight: bold;
+    padding: 15px 20px;
+    margin: 10px;
+    border: 2px solid #00FFFF;
+    background-color: #121b2e;
+    color: #e8e8e8;
+    border-radius: 15px;
+    position: relative;
+    bottom: 10px;
+}
+
+input:hover{
+
+    border: 2px solid #00FFFF;
+    outline: none;
+}
+
+.myText {
+
+    font-size: 20px;
+    font-weight: bold;
+}
+
+
+::placeholder {
+
+    color: #e8e8e8;
+    font-family: 'Hind Siliguri', sans-serif;
+}
+
+
+span {
+
+    font-size: 25px;
+    padding: 3px;
+    font-weight: bold;
+    color: #00FFFF;
+    text-align: center;
+    position: relative;
+    bottom: 10px;
+}
+
+
+.submitBtn {
+    font-size: 20px;
+    font-family: 'Hind Siliguri', sans-serif;
+    cursor: pointer;
+    font-weight: bold;
+    padding: 8px 22px;
+    margin: 10px;
+    border: 2px solid #00FFFF;
+    background-color: #121b2e;
+    color: #e8e8e8;
+    border-radius: 15px;
+    position: relative;
+    bottom: 12px;
+}
+
+
+
+#resultSection {
+
+    font-size: 30px;
+    box-shadow: 0 0 15px #e8e8e8;
+    background-color: #121b2e;
+    border-radius: 25px;
+    border: 3px solid #00FFFF;
+    color: #e8e8e8;
+    font-weight: bold;
+    position: relative;
+    top: 10px;
+    margin: 10px;
+    padding: 25px;
+    text-align: center;
+
+}
+
+/* .restartBtn{
+
+    text-align: center;
+    position: relative;
+    top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px 20px;
+    margin: 10px auto;
+    border: 2px solid #00FFFF;
+    background-color: #121b2e;
+    color: #e8e8e8;
+    border-radius: 15px;
+    cursor: pointer;
+ } */
+
+
+.hidden {
+    display: none;
+}
